@@ -10,4 +10,5 @@
   (lib (name "TLC272BCDR")(type "KiCad")(uri "${KIPRJMOD}/Tesi_library/TLC272BCDR.kicad_sym")(options "")(descr ""))
   (lib (name "SP4020-01FTG-C")(type "KiCad")(uri "${KIPRJMOD}/Tesi_library/SP4020-01FTG-C.kicad_sym")(options "")(descr ""))
   (lib (name "STM32C092RBT6")(type "KiCad")(uri "${KIPRJMOD}/Tesi_library/STM32C092RBT6.kicad_sym")(options "")(descr ""))
+  (lib (name "PICO-5VV10")(type "KiCad")(uri "${KIPRJMOD}/Tesi_library/PICO-5VV10.kicad_sym")(options "")(descr ""))
 )

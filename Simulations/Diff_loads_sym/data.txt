@@ -1,0 +1,22 @@
+
+Step
+
+
+Cap	     Trise[s]	              Tfall[s]
+
+10n	trise=0.0160519859501	tfall=0.015736230015
+5n	trise=0.0080259921806	tfall=0.0078681160127
+3n	trise=0.00481559536848	tfall=0.00472086981706
+2n	trise=0.00321039685789	tfall=0.00314724650766
+1n 	trise=0.00160519837932	tfall=0.00157362330641
+
+
+Frequenza
+
+1n arriva fino a 100 Hz senza problemi
+
+3n circa fino a 80 Hz
+
+5n circa fino a  30 Hz
+
+10n 20Hz con tensione media di 6,25kV e ampiezza di 1,25kV
